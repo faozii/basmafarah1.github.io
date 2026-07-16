@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مشغل بصمة فرح للتزيين النسائي</title>
+    <!-- استدعاء خط عربي احترافي من جوجل -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* إعدادات عامة */
+        :root {
+            --primary-color: #b5837c; /* لون ذهبي وردي مستوحى من الشعار */
+            --secondary-color: #fcf8f7; /* لون خلفية فاتح */
+            --text-color: #333333;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* تنسيق الرأس (الهيدر) */
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: var(--white);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        header img {
+            max-width: 250px;
+            height: auto;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            color: var(--primary-color);
+            margin: 0;
+            font-size: 2em;
+        }
+
+        header p {
+            color: #777;
+            font-size: 1.1em;
+            margin-top: 5px;
+        }
+
+        /* تنسيق قسم الأسعار */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            color: var(--primary-color);
+            font-size: 2.2em;
+            margin-bottom: 40px;
+            border-bottom: 2px solid var(--primary-color);
+            display: inline-block;
+            padding-bottom: 10px;
+            position: relative;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* شبكة الأقسام */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        /* بطاقة القسم */
+        .service-card {
+            background: var(--white);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--primary-color);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-card h2 {
+            color: var(--primary-color);
+            font-size: 1.5em;
+            margin-top: 0;
+            margin-bottom: 20px;
+            text-align: center;
+            border-bottom: 1px dashed #ddd;
+            padding-bottom: 10px;
+        }
+
+        /* قائمة الخدمات داخل البطاقة */
+        .service-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .service-list li {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f0f0;
+            font-size: 1em;
+        }
+
+        .service-list li:last-child {
+            border-bottom: none;
+        }
+
+        .service-name {
+            font-weight: 600;
+        }
+
+        .service-price {
+            color: var(--primary-color);
+            font-weight: 700;
+            direction: ltr; /* لضمان ظهور كلمة SAR بشكل صحيح مع الأرقام */
+        }
+
+        /* تنسيق الفوتر (التواصل والموقع) */
+        footer {
+            background-color: var(--primary-color);
+            color: var(--white);
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 50px;
+        }
+
+        footer h3 {
+            margin-top: 0;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .contact-links a {
+            background-color: var(--white);
+            color: var(--primary-color);
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .contact-links a:hover {
+            background-color: #333;
+            color: var(--white);
+        }
+
+        .phone-number {
+            font-size: 1.5em;
+            direction: ltr;
+            display: inline-block;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .copyright {
+            margin-top: 20px;
+            font-size: 0.9em;
+            border-top: 1px solid rgba(255,255,255,0.3);
+            padding-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- قسم الرأس والشعار -->
+    <header>
+        <!-- تم إضافة الشعار هنا -->
+        <img src="1784121916062.png" alt="شعار بصمة فرح">
+        <h1>مشغل بصمة فرح</h1>
+        <p>للتزيين النسائي - وجهتكِ الأولى للجمال والأناقة</p>
+    </header>
+
+    <!-- قسم الأسعار والخدمات -->
+    <div class="container">
+        <h2 class="section-title">قائمة أسعار الخدمات</h2>
+        
+        <div class="services-grid">
+            
+            <!-- قسم 1: خدمات قسم الشعر -->
+            <div class="service-card">
+                <h2>خدمات قسم الشعر</h2>
+                <ul class="service-list">
+                    <li><span class="service-name">استشوار شعر</span> <span class="service-price">50 - 150 SAR</span></li>
+                    <li><span class="service-name">غسيل شعر</span> <span class="service-price">15 SAR</span></li>
+                    <li><span class="service-name">رنساج</span> <span class="service-price">250 SAR</span></li>
+                    <li><span class="service-name">صبغه لون واحد</span> <span class="service-price">230 - 450 SAR</span></li>
+                    <li><span class="service-name">صبغه خصله وحده</span> <span class="service-price">25 SAR</span></li>
+                    <li><span class="service-name">ويفي فرشاه</span> <span class="service-price">60 - 200 SAR</span></li>
+                    <li><span class="service-name">قص اطراف</span> <span class="service-price">50 SAR</span></li>
+                    <li><span class="service-name">قص موديل</span> <span class="service-price">70 SAR</span></li>
+                    <li><span class="service-name">قص غره</span> <span class="service-price">30 SAR</span></li>
+                    <li><span class="service-name">سيراميك بدون استشوار</span> <span class="service-price">60 - 230 SAR</span></li>
+                    <li><span class="service-name">تجديل خصل (ضفائر)</span> <span class="service-price">150 - 230 SAR</span></li>
+                    <li><span class="service-name">هايلات مع لون</span> <span class="service-price">400 - 1000 SAR</span></li>
+                    <li><span class="service-name">هايلات بدون لون</span> <span class="service-price">230 - 500 SAR</span></li>
+                    <li><span class="service-name">تسريحه شعر</span> <span class="service-price">180 - 400 SAR</span></li>
+                </ul>
+            </div>
+
+            <!-- قسم 2: العناية بالشعر -->
+            <div class="service-card">
+                <h2>قسم العناية بالشعر</h2>
+                <ul class="service-list">
+                    <li><span class="service-name">بروتين</span> <span class="service-price">300 - 1000 SAR</span></li>
+                    <li><span class="service-name">حمام زيت</span> <span class="service-price">60 - 100 SAR</span></li>
+                    <li><span class="service-name">فيلر جلسه وحده</span> <span class="service-price">150 - 250 SAR</span></li>
+                </ul>
+            </div>
+
+            <!-- قسم 3: خدمات العناية بالوجه -->
+            <div class="service-card">
+                <h2>خدمات العناية بالوجه</h2>
+                <ul class="service-list">
+                    <li><span class="service-name">تشقير حواجب</span> <span class="service-price">30 SAR</span></li>
+                    <li><span class="service-name">صبغة حواجب</span> <span class="service-price">30 SAR</span></li>
+                    <li><span class="service-name">تشقير وصبغة حواجب</span> <span class="service-price">50 SAR</span></li>
+                    <li><span class="service-name">رموش كامله</span> <span class="service-price">60 SAR</span></li>
+                    <li><span class="service-name">رموش حبه حبه</span> <span class="service-price">70 SAR</span></li>
+                    <li><span class="service-name">رموش مع زبونه</span> <span class="service-price">40 SAR</span></li>
+                    <li><span class="service-name">فتله وجه</span> <span class="service-price">50 SAR</span></li>
+                    <li><span class="service-name">شنب خيط</span> <span class="service-price">30 SAR</span></li>
+                    <li><span class="service-name">مكياج ناعم بدون رموش</span> <span class="service-price">200 SAR</span></li>
+                    <li><span class="service-name">مكياج ناعم ب رموش</span> <span class="service-price">250 SAR</span></li>
+                    <li><span class="service-name">مكياج سهرة</span> <span class="service-price">300 SAR</span></li>
+                    <li><span class="service-name">مكياج سهره مع رموش</span> <span class="service-price">350 SAR</span></li>
+                    <li><span class="service-name">تنظيف بشره عادي</span> <span class="service-price">150 SAR</span></li>
+                    <li><span class="service-name">تنظيف بشره عميق</span> <span class="service-price">230 SAR</span></li>
+                    <li><span class="service-name">وجه ورقبه شمع وفتله</span> <span class="service-price">70 SAR</span></li>
+                </ul>
+            </div>
+
+            <!-- قسم 4: خدمات العناية بالجسم -->
+            <div class="service-card">
+                <h2>خدمات العناية بالجسم</h2>
+                <ul class="service-list">
+                    <li><span class="service-name">حمام مغربي</span> <span class="service-price">250 SAR</span></li>
+                    <li><span class="service-name">مساج ساعه</span> <span class="service-price">250 SAR</span></li>
+                    <li><span class="service-name">مساج نص ساعه</span> <span class="service-price">180 SAR</span></li>
+                    <li><span class="service-name">الإبط (حلاوه او شمع)</span> <span class="service-price">30 SAR</span></li>
+                    <li><span class="service-name">قدمين (حلاوه او واكس)</span> <span class="service-price">180 SAR</span></li>
+                    <li><span class="service-name">حلاوه جسم كامل</span> <span class="service-price">300 SAR</span></li>
+                    <li><span class="service-name">بطن</span> <span class="service-price">60 SAR</span></li>
+                    <li><span class="service-name">ظهر</span> <span class="service-price">70 SAR</span></li>
+                    <li><span class="service-name">نص يدين</span> <span class="service-price">58 SAR</span></li>
+                    <li><span class="service-name">نص رجلين</span> <span class="service-price">70 SAR</span></li>
+                </ul>
+            </div>
+
+            <!-- قسم 5: العناية باليدين والقدمين -->
+            <div class="service-card">
+                <h2>العناية باليدين والقدمين</h2>
+                <ul class="service-list">
+                    <li><span class="service-name">منكير</span> <span class="service-price">50 SAR</span></li>
+                    <li><span class="service-name">بديكير</span> <span class="service-price">80 SAR</span></li>
+                    <li><span class="service-name">لون</span> <span class="service-price">15 SAR</span></li>
+                    <li><span class="service-name">لون فرنسي</span> <span class="service-price">30 SAR</span></li>
+                    <li><span class="service-name">برافين نص يدين</span> <span class="service-price">60 SAR</span></li>
+                    <li><span class="service-name">برافين نص رجلين</span> <span class="service-price">70 SAR</span></li>
+                    <li><span class="service-name">بديكير منيكير</span> <span class="service-price">130 SAR</span></li>
+                    <li><span class="service-name">جل اظافر</span> <span class="service-price">300 SAR</span></li>
+                    <li><span class="service-name">اكريلك</span> <span class="service-price">400 SAR</span></li>
+                    <li><span class="service-name">رسم ع اظافر</span> <span class="service-price">50 SAR</span></li>
+                    <li><span class="service-name">تركيب اظافر</span> <span class="service-price">70 SAR</span></li>
+                    <li><span class="service-name">قص اظافر</span> <span class="service-price">15 SAR</span></li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- قسم الفوتر ومعلومات التواصل -->
+    <footer>
+        <h3>تواصل معنا</h3>
+        <p>نسعد بخدمتكم في أي وقت، تواصلوا معنا عبر القنوات التالية:</p>
+        
+        <div class="phone-number">
+            📞 0505643326
+        </div>
+
+        <div class="contact-links">
+            <a href="https://www.instagram.com/hairstylesoaad?utm_source=qr" target="_blank">Instagram</a>
+            <a href="https://www.tiktok.com/@hairstylesoaad?_r=1&_t=ZS-983YAN9f68b" target="_blank">TikTok 1</a>
+            <a href="https://www.tiktok.com/@bsmh_farh?_r=1&_t=ZS-983Y66e4Sxw" target="_blank">TikTok 2</a>
+            <a href="https://maps.app.goo.gl/igxgTt3gdP5ZcVDN8?g_st=ic" target="_blank">📍 موقع المشغل (خرائط جوجل)</a>
+        </div>
+
+        <div class="copyright">
+            &copy; 2026 مشغل بصمة فرح للتزيين النسائي. جميع الحقوق محفوظة.
+        </div>
+    </footer>
+
+</body>
+</html>
